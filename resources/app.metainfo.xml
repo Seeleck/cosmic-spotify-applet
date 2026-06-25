@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.github.joseba.cosmic-spotify-applet</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <name>Cosmic Spotify Applet</name>
+  <summary>Spotify applet for COSMIC panel</summary>
+  <developer id="com.github.seeleck">
+    <name>Seeleck</name>
+  </developer>
+  <description>
+    <p>
+      A Spotify applet for the COSMIC Desktop panel. It displays the album art of the currently playing track on Spotify. Hovering over the icon displays the track name and artist. Clicking the icon toggles play/pause.
+    </p>
+  </description>
+  <url type="homepage">https://github.com/joseba/cosmic-spotify-applet</url>
+  <url type="bugtracker">https://github.com/joseba/cosmic-spotify-applet/issues</url>
+  <url type="vcs-browser">https://github.com/joseba/cosmic-spotify-applet</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>The applet displaying Spotify album art in the COSMIC panel</caption>
+      <image>https://github.com/joseba/cosmic-spotify-applet/raw/main/resources/screenshot.png</image>
+    </screenshot>
+  </screenshots>
+  <launchable type="desktop-id">com.github.joseba.cosmic-spotify-applet.desktop</launchable>
+  <provides>
+    <id>com.system76.CosmicApplet</id>
+    <binary>cosmic-spotify-applet</binary>
+  </provides>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <control>touch</control>
+  </supports>
+  <categories>
+    <category>COSMIC</category>
+  </categories>
+  <keywords>
+    <keyword>COSMIC</keyword>
+    <keyword>Spotify</keyword>
+    <keyword>Applet</keyword>
+    <keyword>Panel</keyword>
+  </keywords>
+  <content_rating type="oars-1.1" />
+</component>
