@@ -1,5 +1,5 @@
 name := 'cosmic-spotify-applet'
-appid := 'com.github.joseba.cosmic-spotify-applet'
+appid := 'com.github.seeleck.cosmic-spotify-applet'
 
 rootdir := ''
 prefix := '/usr'
