@@ -39,7 +39,7 @@ modules:
       - install -Dm0644 resources/icon.svg /app/share/icons/hicolor/scalable/apps/com.github.joseba.cosmic-spotify-applet.svg
     sources:
       - type: git
-        url: https://github.com/joseba/cosmic-spotify-applet.git
-        tag: v0.1.0 # O la versión que utilices
-        commit: https://github.com/Seeleck/cosmic-spotify-applet.git
+        url: https://github.com/Seeleck/cosmic-spotify-applet.git
+        branch: main
+        commit: 1a275b328c89eed35e587953513372d8d9801101
       - cargo-sources.json
