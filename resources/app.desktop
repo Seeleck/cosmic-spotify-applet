@@ -2,7 +2,7 @@
 Name=Cosmic Spotify Applet
 Comment=Spotify applet for COSMIC panel
 Type=Application
-Icon=com.github.seeleck.cosmic-spotify-applet
+Icon=io.github.seeleck.cosmic-spotify-applet
 Exec=cosmic-spotify-applet %F
 Terminal=false
 StartupNotify=true
